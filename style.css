@@ -1,0 +1,14 @@
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#0B0B10}
+a{color:#F26AB0}a:hover{color:#FFFFFF}
+img{max-width:100%;height:auto}
+@media (max-width:640px){
+  h1{font-size:40px!important;line-height:1.05!important}
+  h2{font-size:30px!important}
+  h3{font-size:24px!important}
+  div[style*="border:2px solid #B3125F"]{padding:24px!important}
+  div[style*="padding:88px 32px"]{padding-top:56px!important;padding-bottom:56px!important}
+  div[style*="padding:96px 0 72px"],div[style*="padding:72px 0 48px"]{padding-top:40px!important;padding-bottom:40px!important}
+  p[style*="font-size:20px"]{font-size:18px!important}
+}
