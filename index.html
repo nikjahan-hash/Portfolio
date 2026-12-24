@@ -47,9 +47,22 @@
 <div id="contact" style="background:#16161D;border-top:1px solid #2A2A35">
 <div style="max-width:1160px;margin:0 auto;padding:64px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px">
 <h2 style="margin:0;font-family:'Archivo',sans-serif;font-weight:800;font-size:36px">Let's talk.</h2>
-<div style="display:flex;gap:14px;flex-wrap:wrap"><a href="mailto:nik.jahan@gmail.com" style="background:#B3125F;color:#FFFFFF;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:8px">Email me</a><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/nikhat-jahan-609376449" style="border:1.5px solid #F5F3F7;color:#F5F3F7;text-decoration:none;font-weight:700;padding:12px 24px;border-radius:8px">LinkedIn</a></div>
+<div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start">
+<div style="display:flex;gap:14px;flex-wrap:wrap"><a href="mailto:nik.jahan@gmail.com?subject=Opportunity%20for%20Nikhat%20Jahan" style="background:#B3125F;color:#FFFFFF;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:8px">Email me</a><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/nikhat-jahan-609376449" style="border:1.5px solid #F5F3F7;color:#F5F3F7;text-decoration:none;font-weight:700;padding:12px 24px;border-radius:8px">LinkedIn</a></div>
+<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:15px;color:#B8B6C2">
+<span>nik.jahan@gmail.com</span>
+<button type="button" id="copy-email" style="font:inherit;font-size:14px;font-weight:700;color:#F5F3F7;background:transparent;border:1px solid #2A2A35;border-radius:6px;padding:6px 12px;cursor:pointer">Copy</button>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nik.jahan@gmail.com&amp;su=Opportunity%20for%20Nikhat%20Jahan" target="_blank" rel="noopener" style="font-size:14px;font-weight:700">Open in Gmail</a>
 </div>
 </div>
 </div>
+</div>
+</div>
+<script>
+(function(){var b=document.getElementById('copy-email');if(!b)return;
+b.addEventListener('click',function(){var t='nik.jahan@gmail.com';
+function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},2000)}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){prompt('Copy my email:',t)})}else{prompt('Copy my email:',t)}});})();
+</script>
 </body>
 </html>
